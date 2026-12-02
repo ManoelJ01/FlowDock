@@ -1115,6 +1115,7 @@ dialog::backdrop {
   gap: 12px;
 }
 .cover-footer {
+  margin-top: auto;
   font-size: 0.82rem;
   color: #fff;
   text-shadow: 0 1px 8px #000;
