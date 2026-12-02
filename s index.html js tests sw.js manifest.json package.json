@@ -1,0 +1,25 @@
+warning: in the working copy of 'css/style.css', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'index.html', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'js/app.js', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'js/data.js', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'js/modules/booking.js', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'js/modules/eta-engine.js', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'js/modules/queue-engine.js', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'js/storage.js', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'manifest.json', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'package.json', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'sw.js', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'tests/queue.test.js', LF will be replaced by CRLF the next time Git touches it
+ css/style.css              | 1146 [32m++++++++++++++++++++++++++++++++++++++++[m[31m-[m
+ index.html                 |   22 [32m+[m[31m-[m
+ js/app.js                  | 1205 [32m+++++++++++++++++++++++++++++++++++++++++++[m[31m-[m
+ js/data.js                 |  117 [32m++++[m[31m-[m
+ js/modules/booking.js      |  119 [32m++++[m[31m-[m
+ js/modules/eta-engine.js   |   28 [32m+[m[31m-[m
+ js/modules/queue-engine.js |  157 [32m+++++[m[31m-[m
+ js/storage.js              |   79 [32m++[m[31m-[m
+ manifest.json              |   17 [32m+[m[31m-[m
+ package.json               |   10 [32m+[m[31m-[m
+ sw.js                      |   47 [32m+[m[31m-[m
+ tests/queue.test.js        |  108 [32m+++[m[31m-[m
+ 12 files changed, 2962 insertions(+), 93 deletions(-)
