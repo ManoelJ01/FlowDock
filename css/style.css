@@ -880,7 +880,8 @@ dialog::backdrop {
 @media (max-width: 600px) {
   .cover-page {
     padding: 20px;
-    background-position: 56% center;
+    background-image: url("../assets/images/flowdock-cover2.webp");
+    background-position: center;
   }
   .cover-brand .icon {
     width: 29px;
